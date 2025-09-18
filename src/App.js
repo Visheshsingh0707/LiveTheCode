@@ -1,25 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./style.css";
+import Navbar from "./components/Navbar.js";
+import Hero from "./components/Hero";
+import ParallaxOne from "./components/ParallaxOne";
+import ParallaxTwo from "./components/ParallaxTwo";
+import ParallaxThree from "./components/ParallaxThree";
+import Footer from "./components/Footer";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+    <>
+      <Navbar />
+      <Hero />
+      <div className="info-text section-plr">
+        <h2>Electric Motorcycle Saving Calculator</h2>
+        <p>Lorem Lorem Ipsum</p>
+      </div>
+      <ParallaxOne />
+      <div className="para section-plr">
+        <p>Modern and evolution.</p>
+        <hr />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Electric motorcycles first-hand. Visit our store to test ride "Bolt"
+          and be part of the technology revolution.
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+      </div>
+      <ParallaxTwo />
+      <div className="para section-plr">
+        <p>Modern revolution.</p>
+      </div>
+      <ParallaxThree />
+      <div className="info-text section-plr">
+        <h2>Electric Motorcycle Saving Calculator</h2>
+        <p>Lorem type specimen book.</p>
+      </div>
+      <Footer />
+    </>
   );
 }
 
 export default App;
+
